@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Lift - Sistema de Pedidos</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Lista de Pedidos</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Pedido</th>
+                    <th>Cliente</th>
+                    <th>Data</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="lista-corpo"></tbody>
+
+        </table>
+    </div>
+
+    <div id="painel-detalhes" class="card hidden">
+
+        <h2 id="detalhe-titulo">Detalhes</h2>
+
+        <div class="grid-info" id="dados-cliente"></div>
+
+        <h3>Itens do Pedido</h3>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Cód. Produto</th>
+                    <th>Nome Produto</th>
+                    <th>Qtd</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+
+            <tbody id="lista-itens"></tbody>
+
+        </table>
+
+        <div class="total-box" id="valor-final">
+            Total: R$ 0.00
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+:root {
+font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+background-color: #f0f2f5;
+margin: 0;
+padding: 20px;
+display: flex;
+justify-content: center;
+}
+
+.container {
+display: flex;
+gap: 20px;
+width: 100%;
+max-width: 1200px;
+}
+
+.card {
+background: white;
+padding: 25px;
+border-radius: 12px;
+flex: 1;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+border: 1px solid #ddd;
+min-height: 550px;
+}
+
+h2 {
+color: #333;
+margin-top: 0;
+border-bottom: 2px solid #eee;
+padding-bottom: 10px;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+}
+
+th {
+background: #f8f9fa;
+padding: 12px;
+text-align: left;
+border-bottom: 2px solid #dee2e6;
+color: #666;
+}
+
+td {
+padding: 12px;
+border-bottom: 1px solid #eee;
+cursor: pointer;
+font-size: 14px;
+}
+
+tr:hover td {
+background-color: #f1f3f5;
+}
+
+.hidden {
+display: none;
+}
+
+.grid-info {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 15px;
+background: #f8f9fa;
+padding: 15px;
+border-radius: 8px;
+margin-bottom: 20px;
+}
+
+.total-box {
+text-align: right;
+margin-top: 25px;
+font-size: 1.4em;
+font-weight: bold;
+color: #2c3e50;
+border-top: 2px solid #eee;
+padding-top: 10px;
+}
+
+.selected {
+background-color: #e7f3ff !important;
+}
